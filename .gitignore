@@ -1,0 +1,20 @@
+# Data stays on local, never on Github
+data/
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.__pycache__
+
+Secrets and local settings
+.env
+
+# Jupyter and OS clutter
+
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+
