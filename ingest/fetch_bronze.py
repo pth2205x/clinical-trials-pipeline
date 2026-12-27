@@ -1,7 +1,9 @@
 import json
-from datetime import date
+from datetime import datetime
+from datetime import time
 from pathlib import Path
 import time
+
 import requests
 
 MAX_PAGES = 5 #keep test runs small; raise later
@@ -13,7 +15,8 @@ page_token = None
 page_number = 1
 total = 0
 
-run_folder = Path("data/bronze") / date.today().isoformat()
+run_folder = Path("data/bronze") / datetime.now().strftime("%Y-%m-%d_%H%M")
+                                                           
 run_folder.mkdir(parents=True, exist_ok=True)
 
 while True:
